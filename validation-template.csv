@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"16 test cases; T08=1, others=0","16 passed, 0 errors",PASS,Task4_Simulation_Pass.png
+T02,Missing or empty input,Unknown input propagation (synthetic X test),"input_b=X, y=X",OBSERVED,Task4_T02_Missing_Input_Waveform.png
+T03,Constraint violation,No expected behavior defined in template,"enable=X, y=0",OBSERVED,Task4_T03_Constraint_Waveform.png
